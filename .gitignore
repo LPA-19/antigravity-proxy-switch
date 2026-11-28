@@ -1,0 +1,7 @@
+/launcher-state.json*
+/dist/
+/tests/.launcher-test-*/
+/tests/.tmp-portable-install-*/
+*.lnk
+.env
+.env.*
