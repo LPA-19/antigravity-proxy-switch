@@ -8,6 +8,8 @@ Windows 上的 Antigravity 桌面启动开关。需要 Windows PowerShell 5.1、
 
 ### 使用
 
+日常使用只需正常开启 Clash，确保本机 HTTP 或混合代理端口可用。**无需开启 TUN 模式。** 从本开关启用代理并启动 Antigravity，即可正常打开应用并使用模型对话。
+
 1. 下载并解压便携版 ZIP，也可以从源码 ZIP 运行。 [下载便携版](https://github.com/LPA-19/antigravity-proxy-switch/releases/latest) · [下载源码](https://github.com/LPA-19/antigravity-proxy-switch/archive/refs/heads/main.zip)
 2. 双击 `Antigravity代理开关.cmd` 打开开关。双击 `一键部署到桌面.cmd` 可安装桌面快捷方式。
 3. 先完全退出已经打开的 Antigravity，再选择代理状态并点击「启动 Antigravity」。可单独点击「检查连接」。
@@ -23,6 +25,8 @@ Windows 上的 Antigravity 桌面启动开关。需要 Windows PowerShell 5.1、
 A Windows launcher for Antigravity with an app-scoped Clash proxy switch. It requires Windows PowerShell 5.1, Windows `curl.exe`, a local Antigravity installation, and a running Clash HTTP or mixed proxy.
 
 ### Usage
+
+For everyday use, run Clash with a working local HTTP or mixed proxy. **TUN mode is not required.** Enable the proxy in this launcher and start Antigravity to open the app and use model chat.
 
 1. Extract the portable ZIP or run the launcher from the extracted source ZIP. [Download portable ZIP](https://github.com/LPA-19/antigravity-proxy-switch/releases/latest) · [Download source](https://github.com/LPA-19/antigravity-proxy-switch/archive/refs/heads/main.zip)
 2. Open `Antigravity代理开关.cmd` to launch the switch. Run `一键部署到桌面.cmd` to add desktop shortcuts.
